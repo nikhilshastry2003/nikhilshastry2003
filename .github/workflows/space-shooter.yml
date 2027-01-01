@@ -1,0 +1,26 @@
+name: Update space shooter
+
+on:
+  schedule:
+    - cron: "23 1 * * 1" # Mondays, 06:53 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/space_shooter.py "$GITHUB_REPOSITORY_OWNER" assets/space-shooter.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          git add assets/space-shooter.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update space shooter"
+          git push

@@ -1,13 +1,21 @@
+<p><img src="assets/hero.svg" width="100%" alt="Nikhil Shastry, software engineer in Bengaluru. I solve business problems with products and autonomous systems."></p>
+
+I build things that take repetitive work off people's hands, and I like to move fast: build it, ship it, learn from it.
+
+**[Email me](mailto:nikhilshastry2003@gmail.com)**
+
+## Projects
+
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Nikhil Shastry, software engineer in Bengaluru. I build products and ship them." width="100%">
-</picture>
+<a href="https://github.com/nikhilshastry2003/taxdesk-ai"><img src="assets/card-taxdesk.svg" width="335" alt="TaxDesk, in progress. A local-first filing tracker for Indian tax practitioners. Client onboarding works today; monthly tracking is next. FastAPI, SQLite, pytest."></a>
+<img src="assets/card-studenthive.svg" width="335" alt="StudentHive, founder, private code. A study workspace that builds plans and answers questions from a student's own course material. Next.js, TypeScript, SQLite.">
+<a href="https://github.com/Developer1010x/open-play"><img src="assets/card-openplay.svg" width="335" alt="OpenPlay, open-source contributor. Screen casting over your own network. I worked on AirPlay error handling, remembering the chosen screen, and CI checks. Rust."></a>
+<a href="https://github.com/nikhilshastry2003/adw-generic"><img src="assets/card-adw.svg" width="335" alt="ADW, autonomous workflow. Takes a written plan through coding, build checks and a pull request. When a step fails, it patches and retries. Python, Claude Code."></a>
 </p>
 
-I'm an engineer who likes solving real business problems. I build products and autonomous systems that take repetitive work off people's hands, and I like to move fast: build it, ship it, learn from it.
+## My year in commits
 
-**[Projects](#projects)** · **[Email me](mailto:nikhilshastry2003@gmail.com)**
+<p><img src="assets/space-shooter.svg" width="100%" alt="A spaceship shooting through my GitHub contribution graph"></p>
 
 ## What I do now
 
@@ -16,27 +24,6 @@ At **Colligence Research**, I work on the internal developer platform.
 - **Control panel:** shows each product team what is running where, whether a release is ready, and what is blocking it.
 - **Releases:** readiness checks, staged deploys, promotion and rollback, for servers and for iOS, macOS, Android and Windows apps.
 - **Pipelines and infrastructure:** shared CI/CD workflows, code signing, and staging and production servers managed as code.
-
-## Projects
-
-<table>
-  <tr>
-    <td width="30%" valign="top"><b><a href="https://github.com/nikhilshastry2003/taxdesk-ai">TaxDesk</a></b><br><sub>In progress</sub></td>
-    <td valign="top">A local-first filing tracker for Indian tax practitioners. Client onboarding works today; monthly filing tracking is next.<br><br><code>FastAPI</code> <code>SQLite</code> <code>raw SQL</code> <code>pytest</code></td>
-  </tr>
-  <tr>
-    <td valign="top"><b><a href="https://github.com/Developer1010x/open-play">OpenPlay</a></b><br><sub>Open-source contributor</sub></td>
-    <td valign="top">Screen casting over your own network. I worked on AirPlay error handling, remembering the chosen screen, and CI checks.<br><br><code>Rust</code> <code>AirPlay</code> <code>GitHub Actions</code></td>
-  </tr>
-  <tr>
-    <td valign="top"><b><a href="https://github.com/nikhilshastry2003/adw-generic">ADW</a></b><br><sub>Autonomous workflow</sub></td>
-    <td valign="top">Takes a written plan through coding, build checks and a pull request. When a step fails, it looks for the cause, patches it and retries.<br><br><code>Python</code> <code>Claude Code</code> <code>GitHub CLI</code></td>
-  </tr>
-  <tr>
-    <td valign="top"><b><a href="https://github.com/nikhilshastry2003/dev-onboarding">Dev Onboarding</a></b><br><sub>Developer tool</sub></td>
-    <td valign="top">Sets up a new developer's machine with one command, then generates a guide to the project from the repo itself.<br><br><code>Python</code> <code>just</code> <code>YAML</code></td>
-  </tr>
-</table>
 
 ## Tools
 
