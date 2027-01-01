@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-I like working on the whole path: building a product, getting it released safely, and keeping it running.
+I'm an engineer who likes solving real business problems. I build products and autonomous systems that take repetitive work off people's hands, and I like to move fast: build it, ship it, learn from it.
 
 **[Projects](#projects)** · **[Email me](mailto:nikhilshastry2003@gmail.com)**
 
@@ -27,6 +27,14 @@ At **Colligence Research**, I work on the internal developer platform.
   <tr>
     <td valign="top"><b><a href="https://github.com/Developer1010x/open-play">OpenPlay</a></b><br><sub>Open-source contributor</sub></td>
     <td valign="top">Screen casting over your own network. I worked on AirPlay error handling, remembering the chosen screen, and CI checks.<br><br><code>Rust</code> <code>AirPlay</code> <code>GitHub Actions</code></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/nikhilshastry2003/adw-generic">ADW</a></b><br><sub>Autonomous workflow</sub></td>
+    <td valign="top">Takes a written plan through coding, build checks and a pull request. When a step fails, it looks for the cause, patches it and retries.<br><br><code>Python</code> <code>Claude Code</code> <code>GitHub CLI</code></td>
+  </tr>
+  <tr>
+    <td valign="top"><b><a href="https://github.com/nikhilshastry2003/dev-onboarding">Dev Onboarding</a></b><br><sub>Developer tool</sub></td>
+    <td valign="top">Sets up a new developer's machine with one command, then generates a guide to the project from the repo itself.<br><br><code>Python</code> <code>just</code> <code>YAML</code></td>
   </tr>
 </table>
 
