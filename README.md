@@ -1,6 +1,6 @@
 <p><img src="assets/hero.svg" width="100%" alt="Nikhil Shastry, software engineer in Bengaluru. I build products, the tools that help teams ship them, and the infrastructure they run on."></p>
 
-I like building things that help people, and I learn by doing.
+I like building things that help people, and I learn by doing. I build with AI tools like Claude Code.
 
 **[Email me](mailto:nikhilshastry2003@gmail.com)**
 
@@ -32,4 +32,4 @@ At **Colligence Research**, I work on the internal developer platform.
 
 | Build | Ship | Run |
 | :-- | :-- | :-- |
-| Python, FastAPI, SQL | Gitea Actions, Docker, code signing | OpenTofu, Ansible, Linux |
+| Python, FastAPI, SQL, Claude Code | Gitea Actions, Docker, code signing | OpenTofu, Ansible, Linux |
