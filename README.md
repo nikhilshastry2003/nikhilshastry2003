@@ -1,4 +1,4 @@
-<p><img src="assets/hero.svg" width="100%" alt="Nikhil Shastry, software engineer in Bengaluru. I solve business problems with products and autonomous systems."></p>
+<p><img src="assets/hero.svg" width="100%" alt="Nikhil Shastry, software engineer in Bengaluru. I build products that solve business problems, then ship them and run the infrastructure."></p>
 
 I build things that take repetitive work off people's hands, and I like to move fast: build it, ship it, learn from it.
 
