@@ -1,4 +1,4 @@
-<p><img src="assets/hero.svg" width="100%" alt="Nikhil Shastry, software engineer in Bengaluru. I build products that solve business problems, then ship them and run the infrastructure."></p>
+<p><img src="assets/hero.svg" width="100%" alt="Nikhil Shastry, software engineer in Bengaluru. I build products, ship them, and run the infrastructure they live on."></p>
 
 I build things that take repetitive work off people's hands, and I like to move fast: build it, ship it, learn from it.
 
