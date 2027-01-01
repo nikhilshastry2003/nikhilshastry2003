@@ -19,6 +19,8 @@ I build things that take repetitive work off people's hands, and I like to move 
 
 ## What I do now
 
+**I build products, and I also handle the infrastructure that ships and runs them.**
+
 At **Colligence Research**, I work on the internal developer platform.
 
 - **Control panel:** shows each product team what is running where, whether a release is ready, and what is blocking it.
