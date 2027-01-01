@@ -28,10 +28,6 @@ At **Colligence Research**, I work on the internal developer platform.
     <td valign="top"><b><a href="https://github.com/Developer1010x/open-play">OpenPlay</a></b><br><sub>Open-source contributor</sub></td>
     <td valign="top">Screen casting over your own network. I worked on AirPlay error handling, remembering the chosen screen, and CI checks.<br><br><code>Rust</code> <code>AirPlay</code> <code>GitHub Actions</code></td>
   </tr>
-  <tr>
-    <td valign="top"><b><a href="https://github.com/nikhilshastry2003/AIstudyguide">Study Guide</a></b><br><sub>Personal project</sub></td>
-    <td valign="top">Turns a student's question into a structured study guide.<br><br><code>FastAPI</code> <code>PostgreSQL</code> <code>Next.js</code></td>
-  </tr>
 </table>
 
 ## Tools
