@@ -2,7 +2,7 @@ name: Update space shooter
 
 on:
   schedule:
-    - cron: "23 1 * * 1" # Mondays, 06:53 IST
+    - cron: "23 19 * * *" # every day, 00:53 IST
   workflow_dispatch:
 
 permissions:
