@@ -7,10 +7,10 @@ I build things that take repetitive work off people's hands, and I like to move 
 ## Projects
 
 <p>
-<a href="https://github.com/nikhilshastry2003/taxdesk-ai"><img src="assets/card-taxdesk.svg" width="335" alt="TaxDesk, in progress. A local-first filing tracker for Indian tax practitioners. Client onboarding works today; monthly tracking is next. FastAPI, SQLite, pytest."></a>
-<img src="assets/card-studenthive.svg" width="335" alt="StudentHive, founder, private code. A study workspace that builds plans and answers questions from a student's own course material. Next.js, TypeScript, SQLite.">
-<a href="https://github.com/Developer1010x/open-play"><img src="assets/card-openplay.svg" width="335" alt="OpenPlay, open-source contributor. Screen casting over your own network. I worked on AirPlay error handling, remembering the chosen screen, and CI checks. Rust."></a>
-<a href="https://github.com/nikhilshastry2003/adw-generic"><img src="assets/card-adw.svg" width="335" alt="ADW, autonomous workflow. Takes a written plan through coding, build checks and a pull request. When a step fails, it patches and retries. Python, Claude Code."></a>
+<a href="https://github.com/nikhilshastry2003/taxdesk-ai"><img src="assets/card-taxdesk.svg" width="412" alt="TaxDesk, in progress. A local-first filing tracker for Indian tax practitioners. Client onboarding works today; monthly tracking is next. FastAPI, SQLite, pytest."></a>
+<img src="assets/card-studenthive.svg" width="412" alt="StudentHive, founder, private code. A study workspace that builds plans and answers questions from a student's own course material. Next.js, TypeScript, SQLite.">
+<a href="https://github.com/Developer1010x/open-play"><img src="assets/card-openplay.svg" width="412" alt="OpenPlay, open-source contributor. Screen casting over your own network. I worked on AirPlay error handling, remembering the chosen screen, and CI checks. Rust."></a>
+<a href="https://github.com/nikhilshastry2003/adw-generic"><img src="assets/card-adw.svg" width="412" alt="ADW, autonomous workflow. Takes a written plan through coding, build checks and a pull request. When a step fails, it patches and retries. Python, Claude Code."></a>
 </p>
 
 ## My year in commits
