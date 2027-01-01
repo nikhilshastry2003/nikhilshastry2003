@@ -1,6 +1,6 @@
-<p><img src="assets/hero.svg" width="100%" alt="Nikhil Shastry, software engineer in Bengaluru. I build products, ship them, and run the infrastructure they live on."></p>
+<p><img src="assets/hero.svg" width="100%" alt="Nikhil Shastry, software engineer in Bengaluru. I build products, the tools that help teams ship them, and the infrastructure they run on."></p>
 
-I build things that take repetitive work off people's hands, and I like to move fast: build it, ship it, learn from it.
+I think about the business side too: who has the problem, who would pay to fix it, and how the product reaches them. That's how I'm approaching StudentHive. And I like to move fast: build it, ship it, learn from it.
 
 **[Email me](mailto:nikhilshastry2003@gmail.com)**
 
